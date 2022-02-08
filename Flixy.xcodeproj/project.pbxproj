@@ -9,6 +9,13 @@
 /* Begin PBXBuildFile section */
 		0317BFC9045C283E08EB7328 /* Pods_Flixy_FlixyUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73CBC8841827BA3D21228EF9 /* Pods_Flixy_FlixyUITests.framework */; };
 		6B200F54CB2D6B3141A841B8 /* Pods_Flixy.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C18B7589576FD6D3454E94B /* Pods_Flixy.framework */; };
+		753B41DF27B1DA90005D9A7E /* MoviesGridViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 753B41DE27B1DA90005D9A7E /* MoviesGridViewController.swift */; };
+		753B41E127B1DF5F005D9A7E /* MoviesGridCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 753B41E027B1DF5F005D9A7E /* MoviesGridCell.swift */; };
+		753B41E327B1ED2D005D9A7E /* GridMovieDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 753B41E227B1ED2D005D9A7E /* GridMovieDetailsViewController.swift */; };
+		753B41E527B21724005D9A7E /* DramaViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 753B41E427B21724005D9A7E /* DramaViewController.swift */; };
+		753B41E727B223D6005D9A7E /* DramasGridCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 753B41E627B223D6005D9A7E /* DramasGridCell.swift */; };
+		753B41E927B22B0E005D9A7E /* DramaDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 753B41E827B22B0E005D9A7E /* DramaDetailViewController.swift */; };
+		75A7A0DD27AC7EE800105739 /* MovieDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75A7A0DC27AC7EE800105739 /* MovieDetailsViewController.swift */; };
 		75B062DE27A9C38C00CB981A /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75B062DD27A9C38C00CB981A /* AppDelegate.swift */; };
 		75B062E027A9C38C00CB981A /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75B062DF27A9C38C00CB981A /* SceneDelegate.swift */; };
 		75B062E227A9C38C00CB981A /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75B062E127A9C38C00CB981A /* ViewController.swift */; };
@@ -43,6 +50,13 @@
 		44789133355EFB9020219C0A /* Pods-Flixy.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Flixy.debug.xcconfig"; path = "Target Support Files/Pods-Flixy/Pods-Flixy.debug.xcconfig"; sourceTree = "<group>"; };
 		6346FF962AC235CD552B362D /* Pods-Flixy.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Flixy.release.xcconfig"; path = "Target Support Files/Pods-Flixy/Pods-Flixy.release.xcconfig"; sourceTree = "<group>"; };
 		73CBC8841827BA3D21228EF9 /* Pods_Flixy_FlixyUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Flixy_FlixyUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		753B41DE27B1DA90005D9A7E /* MoviesGridViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesGridViewController.swift; sourceTree = "<group>"; };
+		753B41E027B1DF5F005D9A7E /* MoviesGridCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesGridCell.swift; sourceTree = "<group>"; };
+		753B41E227B1ED2D005D9A7E /* GridMovieDetailsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridMovieDetailsViewController.swift; sourceTree = "<group>"; };
+		753B41E427B21724005D9A7E /* DramaViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DramaViewController.swift; sourceTree = "<group>"; };
+		753B41E627B223D6005D9A7E /* DramasGridCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DramasGridCell.swift; sourceTree = "<group>"; };
+		753B41E827B22B0E005D9A7E /* DramaDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DramaDetailViewController.swift; sourceTree = "<group>"; };
+		75A7A0DC27AC7EE800105739 /* MovieDetailsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailsViewController.swift; sourceTree = "<group>"; };
 		75B062DA27A9C38C00CB981A /* Flixy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Flixy.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		75B062DD27A9C38C00CB981A /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		75B062DF27A9C38C00CB981A /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -127,9 +141,16 @@
 				75B062DF27A9C38C00CB981A /* SceneDelegate.swift */,
 				75B062E127A9C38C00CB981A /* ViewController.swift */,
 				75B062E327A9C38C00CB981A /* Main.storyboard */,
+				753B41E827B22B0E005D9A7E /* DramaDetailViewController.swift */,
+				753B41E627B223D6005D9A7E /* DramasGridCell.swift */,
+				753B41E027B1DF5F005D9A7E /* MoviesGridCell.swift */,
+				753B41DE27B1DA90005D9A7E /* MoviesGridViewController.swift */,
+				753B41E427B21724005D9A7E /* DramaViewController.swift */,
 				75B062E627A9C38E00CB981A /* Assets.xcassets */,
 				75B062E827A9C38E00CB981A /* LaunchScreen.storyboard */,
 				75B062EB27A9C38E00CB981A /* Info.plist */,
+				75A7A0DC27AC7EE800105739 /* MovieDetailsViewController.swift */,
+				753B41E227B1ED2D005D9A7E /* GridMovieDetailsViewController.swift */,
 			);
 			path = Flixy;
 			sourceTree = "<group>";
@@ -392,10 +413,17 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				75A7A0DD27AC7EE800105739 /* MovieDetailsViewController.swift in Sources */,
+				753B41E727B223D6005D9A7E /* DramasGridCell.swift in Sources */,
 				75B062E227A9C38C00CB981A /* ViewController.swift in Sources */,
+				753B41E327B1ED2D005D9A7E /* GridMovieDetailsViewController.swift in Sources */,
 				75B0630E27A9CFAB00CB981A /* TableViewCell.swift in Sources */,
 				75B062DE27A9C38C00CB981A /* AppDelegate.swift in Sources */,
 				75B062E027A9C38C00CB981A /* SceneDelegate.swift in Sources */,
+				753B41E527B21724005D9A7E /* DramaViewController.swift in Sources */,
+				753B41DF27B1DA90005D9A7E /* MoviesGridViewController.swift in Sources */,
+				753B41E127B1DF5F005D9A7E /* MoviesGridCell.swift in Sources */,
+				753B41E927B22B0E005D9A7E /* DramaDetailViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
